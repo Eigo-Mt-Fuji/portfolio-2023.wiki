@@ -1,0 +1,32 @@
+- ChatGPTへの関わり方
+
+  - 関わらない
+  - 関わる
+    - 利用
+      - 無料で使える範囲
+      - 有料課金あり
+    - 開発
+      - LLM本体の開発
+      - LLM本体の開発以外
+        - チューニング / プライベート拡張
+          - （そもそも）独自データによるチューニングの方法は何種類ある
+            - 大別して４種類。「in-context learning（文脈学習）(＝ユーザーの独自の会話データを使用して、モデルを微調整する方法）」は転移学習に該当するらしい。
+              - ファインチューニング（Fine-tuning）：ユーザーの独自データを使用して、モデルのパラメータを微調整する方法です。この方法は、新しいタスクに特化したモデルを構築する際に有効です。
+              - 転移学習（Transfer Learning）: あらかじめ大量のデータでトレーニングされたモデルを再利用し、ユーザーの独自データに合わせて微調整する方法です。この方法は、小規模なデータセットで作業する場合に有効です。
+              - データ拡張（Data Augmentation）: 元のデータセットから新しいデータを生成することによって、データセットのサイズを増やす方法です。この方法は、データが不十分な場合や、モデルの汎化性能を向上させる場合に有効です。
+              - アンサンブル学習（Ensemble Learning）: 複数のモデルを組み合わせて、より正確な予測をする方法です。この方法は、単一のモデルでは解決できない複雑な問題に対処する場合に有効です。
+        - 組み込み(API連携)
+           - OpenAIのAPIをサービスに取り入れる
+             - 需要あるのか..?
+               - 既存の自然言語処理系の機械学習プログラムの正答率を、OpenAIの補完機能で改善した（データ拡張(Data Augmentation)）事例を発見
+                 - つなげ方次第で活用ポイントはありそう
+                   - どういうことを学習しておいたら、需要あるかしら?
+                     - OpenAIのリファレンスをしっかり読み込む
+               - 続々とサービスが発表されてる (信頼できる情報源、あるかしら？)
+                 - ChatGPT Plugins
+                 - ChatPDF
+                 - MatrixFlow(ノーコードタイプAI) - https://www.matrixflow.net/?utm_source=adwords&utm_medium=cpc&utm_campaign=brand&utm_source=google&utm_medium=cpc&utm_campaign=g_shimei&utm_term=matrixflow&gclid=CjwKCAjwrJ-hBhB7EiwAuyBVXfPmwtXyhyx9gggDJKdqX_gUpxUvASJ4q6V94FTJ4jOwuSsk1AS9eBoC9PwQAvD_BwE
+        - プロンプト開発
+           - プロンプトエンジニアリングのテクニック理解する
+             - https://www.promptingguide.ai/techniques/ape
+           - 
