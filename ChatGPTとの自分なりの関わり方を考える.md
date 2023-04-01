@@ -30,3 +30,5 @@
            - プロンプトエンジニアリングのテクニック理解する
              - https://www.promptingguide.ai/techniques/ape
            - 
+
+AWS上で、OpenAI
