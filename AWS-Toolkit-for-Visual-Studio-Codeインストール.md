@@ -47,8 +47,9 @@
   - [Download](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.aws-toolkit-vscode)
 
 - [Connecting to AWS](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/connect.html)
-
 - [Changing AWS Regions](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/setup-region.html)
-
 - [Configuring your toolchain](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/setup-toolchain.html)
+
+
+<img width="1243" alt="スクリーンショット 2023-04-22 20 08 01" src="https://user-images.githubusercontent.com/14959592/233780696-3f7de1f3-411c-480a-8190-dfbb655370af.png">
 
