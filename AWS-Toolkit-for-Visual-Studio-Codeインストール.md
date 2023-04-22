@@ -24,15 +24,31 @@
     - macOS
     - Linux operating system
 
-
 ## 期待する効果
 
 - 機械学習を利用したコードの推奨
 - ステップスルーデバッグ
 - サーバーレスアプリケーションの開発のための統合された経験
   - IDE からのデプロイ
+  - 対応AWSサービス
+    - Step Functions - work with asl files and render state machine visuals
+    - CloudFormation - view CloudFormation stacks
+    - API Gateway - invoke an API gateway endpoint
+    - S3 - view and create S3 folders and buckets, download and upload files, and edit supported files
+    - Lambda - debug locally, invoke on AWS, and create SAM applications
+    - ECS - open a terminal and run commands directly against running ECS containers
+    - CloudWatch Logs - find, view, and export CloudWatch logs
+    - Amazon CodeWhisperer - generate code, scan your code to help identify security vulnerabilities
+    - Amazon CodeCatalyst - locally clone CodeCatalyst repositories, launch VS Code in a cloud dev environment
 
 ## 手順
 
-- https://aws.amazon.com/jp/visualstudiocode/
+- [Installing the Toolkit for VS Code](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/setup-toolkit.html)
+  - [Download](https://marketplace.visualstudio.com/items?itemName=AmazonWebServices.aws-toolkit-vscode)
+
+- [Connecting to AWS](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/connect.html)
+
+- [Changing AWS Regions](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/setup-region.html)
+
+- [Configuring your toolchain](https://docs.aws.amazon.com/toolkit-for-vscode/latest/userguide/setup-toolchain.html)
 
